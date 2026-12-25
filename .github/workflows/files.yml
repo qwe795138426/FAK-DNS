@@ -16,9 +16,6 @@ jobs:
       with:
         python-version: 3.9
     
-    - name: Install dependencies
-      run: pip3 install glob2
-
     - name: Convert Conf Files
       env:
         CN_DNS: ${{ vars.CN_DNS }}
